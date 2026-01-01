@@ -42,10 +42,19 @@ public class ClasePadre {
     public String getEmail() {
         return email;
     }
-
     public void setEmail(String email) {
         this.email = email;
     }
-    
+
+    @Override
+    public String toString() {
+        return "ClasePadre{\n" +
+           "nombre =" + nombre + "\n" +
+           "apellido =" + apellido + "\n" +
+           "edad =" + edad + "\n" +
+           "email =" + email + "\n" +
+           "}";
+}
+
     
 }

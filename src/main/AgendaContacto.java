@@ -1,5 +1,6 @@
 package main;
 
+import clases.Conexion;
 import java.util.Scanner;
 
 public class AgendaContacto {
@@ -9,6 +10,7 @@ public class AgendaContacto {
         Scanner scan = new Scanner(System.in);
         int opcion;
         System.out.println("Bienvenido a tu agenda de contactos!");
+        Conexion.getConnection();
         do {
             System.out.println(
                 "1. Agregar contacto\n" +
