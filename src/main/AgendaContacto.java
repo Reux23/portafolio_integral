@@ -31,7 +31,7 @@ public class AgendaContacto {
                     break;
                 case 2: 
                     
-                    System.out.println("metodo para ver un contacto");
+                    ContactoDAO.verContacto();
                     break;
                 case 3: 
                     
