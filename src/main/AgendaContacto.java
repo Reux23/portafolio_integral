@@ -15,9 +15,9 @@ public class AgendaContacto {
             System.out.println(
                 "1. Agregar contacto\n" +
                 "2. Ver Contacto\n" +
-                "3. Editar Contacto\n" +
-                "4. Eliminar Contacto\n" +
-                "5. Salir"
+                //"3. Editar Contacto\n" +
+                "3. Eliminar Contacto\n" +
+                "4. Salir"
             );
             
             System.out.println("Elije una opcion");
@@ -33,15 +33,12 @@ public class AgendaContacto {
                     
                     ContactoDAO.verContacto();
                     break;
+                
                 case 3: 
                     
-                    System.out.println("metodo para editar contacto");
+                    ContactoDAO.eliminarContacto();
                     break;
                 case 4: 
-                    
-                    System.out.println("metodo para eliminar un contacto");
-                    break;    
-                case 5: 
                     
                     System.out.println("Saliendo de tu agenda, Hasta Luego!!!");
                     break;    

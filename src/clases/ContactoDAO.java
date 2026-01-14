@@ -83,6 +83,28 @@ public static void verContacto () {
     }
 }
 
+public static void eliminarContacto () {
+    String sql ="DELETE from contacto WHERE email = ?";
+    try (Connection conn = getConnection(); //APERTURA DE RECURSOS, AL USAR OBJETO DE LA CONEXION Y OBJETO DE LA CONSULTA DENTRO DEL TRY SE CIENRRAN AUTOMATICAMENTE
+         PreparedStatement ps = conn.prepareStatement(sql)) {
+        Scanner scan = new Scanner(System.in);
+        System.out.println("Ingrese email");
+        String email = scan.nextLine();
+        ps.setString(1, email);
+        System.out.println("contacto eliminado correctamente.");
+        int filasAfectadas = ps.executeUpdate(); 
+        
+        if (filasAfectadas > 0) {
+            System.out.println("Contacto eliminado correctamente.");
+        } else {
+            System.out.println("No se encontró ningún contacto con ese email.");
+        }
+    } catch (SQLException e) {
+        System.out.println("Error al insertar contacto.");
+        e.printStackTrace();
+    }
+}
+
 }
 
 
